@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260421215255KI0PZE</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260421215255L3OWPU</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Sabores del mundo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Nuestro recetario digital multicultural</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Gerardo Cruz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El proyecto &quot;Sabores del Mundo&quot; es una propuesta didáctica diseñada para unir la riqueza intercultural de nuestra aula con el aprendizaje activo del español. A través de la gastronomía, un elemento universal que conecta culturas y recuerdos, realizaremos un viaje colaborativo donde cada estudiante compartirá un trocito de sus raíces mientras mejora sus competencias lingüísticas y digitales.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776799690833</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-aa9cm7kpb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Sabores del mundo</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sabores del mundo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sabores del mundo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sabores del mundo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-aa9cm7kpb</odePageId>
+      <odeBlockId>block-mo8xdfw0-2xhxtnas9</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-aa9cm7kpb</odePageId>
+          <odeBlockId>block-mo8xdfw0-2xhxtnas9</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw0-bbxgd2x8e</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><figure class="exe-figure position-center" style="width: 1408px;"><img src="{{context_path}}/content/resources/Portada.png" width="1408" height="768" alt="Portada del recurso">
+<figcaption class="figcaption"><span class="author">Nano Banana</span>. </figcaption>
+</figure></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-cwpkz0aal</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-cwpkz0aal</odePageId>
+      <odeBlockId>block-mo8xdfw0-ppvi9u1le</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-cwpkz0aal</odePageId>
+          <odeBlockId>block-mo8xdfw0-ppvi9u1le</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw0-18z9reoky</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p style="text-align: justify;"><strong>Título</strong>: "Sabores del mundo"<br><strong>Centro de interés</strong>: La gastronomía como vehículo de identidad cultural y punto de encuentro. El proyecto se centra en el intercambio de recetas tradicionales de los países de origen de mis estudiantes, promoviendo el conocimiento mutuo y la diversidad en el aula.<br><strong>Nivel</strong>: Nivel A2 (del Marco Común Europeo de Referencia para las Lenguas).<br><strong>Temporalización aproximada</strong>: 4 sesiones presenciales de 120 minutos (8 horas).<br><strong>Materia</strong>: Español para extranjeros.<br><strong>Idioma</strong>: Español.</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p>Datos básicos de nuestro proyecto:</p>
+<p>Nombre del proyecto: Sabores del mundo.<br>Tema principal: La comida y las culturas. Vamos a compartir recetas tradicionales de nuestros países para conocernos mejor y aprender cosas nuevas los unos de los otros.<br>Nivel de español: A2 (básico).<br>Tiempo total: 8 horas (divididas en 4 clases de 2 horas cada una).<br>Asignatura: Español como Lengua Extranjera (ELE).<br>Idioma de la clase: Español.</p><button class="exe-udlContent-alt-content-hide">Cerrar</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-cwpkz0aal</odePageId>
+      <odeBlockId>block-mo8xdfw1-s4bh1vocf</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName>udl_eng_curiosidad</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-cwpkz0aal</odePageId>
+          <odeBlockId>block-mo8xdfw1-s4bh1vocf</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw1-9w25yx8f1</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><strong>Descripción general</strong>: A través de este material, pretendo que el alumnado desarrolle su competencia comunicativa y plurilingüe mediante la creación de un producto final tangible y colaborativo: un recetario digital (y opcionalmente, videorrecetas cortas) con los platos de sus países.</p>
+<p><br>Para ello, movilizaremos los siguientes <strong>saberes básicos</strong>:<br>1. <strong>Léxico específico</strong>: Vocabulario de alimentos, cantidades, pesos y utensilios de cocina.<br>2. <strong>Dar instrucciones</strong>: Uso del presente de indicativo con valor de "tú" impersonal para dar instrucciones paso a paso (ej. "primero cortas la cebolla").<br>3. <strong>Cohesión textual (pronombres CD)</strong>: Uso de los pronombres de objeto directo (lo, la, los, las) para evitar repeticiones y dar fluidez a la receta (ej. "cortas la cebolla y la fríes en la sartén"). El alumnado pasará por fases de andamiaje lingüístico hasta llegar a la creación de su propio contenido, fomentando la evaluación formativa y la coevaluación al cocinar mentalmente (o probar) las recetas de sus compañeros.</p>
+<p><br><strong>Justificación de la elección:</strong> retomando mis reflexiones de la rutina de pensamiento de la Tarea 1.1, constato que mi alumnado adulto necesita que el aprendizaje sea significativo y aplicable. La gramática descontextualizada genera frustración, especialmente temas áridos como los pronombres de OD. Al integrar estos saberes básicos en la explicación de un plato que aman y dominan, la motivación intrínseca aumenta. Por otro lado, sé que proponer un trabajo digital colaborativo puede generar resistencias o inseguridades en adultos con distintos niveles de alfabetización digital. Para gestionar esta incertidumbre, siguiendo los principios del DUA, se intentarán proporcionar ayudas y alternativas de formato para la entrega.</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p>Descripción del proyecto: ¿Qué vamos a conseguir?</p>
+<p>Nuestro objetivo principal es mejorar tu nivel de español (hablado y escrito) trabajando todos juntos. Al final del proyecto, crearemos un libro digital de recetas con los platos típicos de vuestros países (y si te animas, ¡también puedes grabar un vídeo corto cocinando!).</p>
+<p>Para lograr esto, vamos a aprender tres cosas muy importantes:</p>
+<p><strong>Vocabulario de cocina: </strong>Aprenderemos los nombres de los alimentos, cómo medir cantidades (gramos, litros...) y los utensilios que usamos para cocinar.<br><strong>Dar instrucciones: </strong>Aprenderemos a explicar paso a paso cómo se hace algo usando el presente (por ejemplo: "primero cortas la cebolla" o "luego añades sal").<br><strong>Usar pronombres (lo, la, los, las): </strong>Aprenderemos a usar estas palabras cortas para no repetir siempre lo mismo y hablar de forma más natural (por ejemplo: "cortas la cebolla y la fríes en la sartén").</p>
+<p><br>Aprenderemos poco a poco, paso a paso. Empezaremos practicando juntos y, al final, serás capaz de escribir tu propia receta. También leeremos las recetas de los compañeros para aprender unos de otros.</p>
+<p><strong>¿Por qué hacemos este proyecto?</strong></p>
+<ul>
+<li>Aprender de forma útil: Estudiar gramática de memoria puede ser aburrido y difícil. Por eso, vamos a practicar el español hablando de algo real, que te gusta y que sabes hacer muy bien: ¡la comida de tu país!<br></li>
+<li>Ayuda con la tecnología: Sabemos que usar ordenadores o programas nuevos en internet puede dar un poco de miedo. No te preocupes. Te vamos a ayudar en todo momento y, si tienes problemas, siempre te daremos otras opciones más fáciles para entregar tu trabajo. ¡Lo importante es participar!</li>
+</ul><button class="exe-udlContent-alt-content-hide">Cerrar</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-kanfwt89g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-kanfwt89g</odePageId>
+      <odeBlockId>block-mo8xdfw1-2pbrw83yb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-kanfwt89g</odePageId>
+          <odeBlockId>block-mo8xdfw1-2pbrw83yb</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw1-x8ae6ykwn</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/infografía seguridad.png" width="1423" height="2237" alt="Recomendaciones de seguridad"></p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p><strong>Normas de seguridad en internet para nuestra clase</strong></p>
+<p>Aquí tienes 4 reglas básicas para proteger tus datos y usar la tecnología de forma segura en nuestro curso:</p>
+<p><strong>1. Mensajes de la clase </strong>(Comunicación oficial): Para hablar de las tareas o del curso, usa siempre tu correo electrónico oficial y la plataforma Classroom. No usamos WhatsApp para temas de la clase.</p>
+<p><br><strong>2. Fotos y vídeos</strong>: Pregunta siempre antes de grabar un vídeo o hacer una foto a alguien. Nunca compartas fotos de tus compañeros en internet si ellos no te dan permiso.</p>
+<p><br><strong>3. Uso de la inteligencia artificial (IA</strong>): Si usas chats de Inteligencia Artificial para ayudarte a corregir tareas, nunca escribas tu información real (como tu nombre, teléfono o dirección). Inventa nombres falsos por seguridad.</p>
+<p><br><strong>4. Compartir documentos</strong>: Cuando subas un documento o trabajo a internet, revisa siempre quién puede verlo. Ten cuidado con la información personal que dejas en la red.<br><br></p><button class="exe-udlContent-alt-content-hide">Close</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-h9da1jo8p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a hacer? Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a hacer? Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¿Qué vamos a hacer? Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a hacer? Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-h9da1jo8p</odePageId>
+      <odeBlockId>block-mo8xdfw1-lu0beph68</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-h9da1jo8p</odePageId>
+          <odeBlockId>block-mo8xdfw1-lu0beph68</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw1-hz488sbur</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><strong>Recetario digital multicultural</strong></p>
+<p>¡Hola a todos y todas!</p>
+<p>Durante esta unidad vamos a aprender mucho sobre la comida, cómo dar instrucciones y cómo usar los pronombres para hablar como verdaderos nativos.&nbsp;</p>
+<p>Al final de este proyecto, vamos a crear juntos un recetario digital multicultural. Será un libro de recetas en internet (Padlet) donde cada uno de vosotros compartirá un plato típico de su país o región.</p>
+<p>Para lograrlo, estos son los pasos que vas a seguir:</p>
+<ol>
+<li><strong>Elige tu plato estrella.</strong> Piensa en una receta tradicional de tu cultura que te guste mucho y que quieras enseñar a tus compañeros.</li>
+<li><strong>Escribe la receta. </strong>Tendrás que redactar los ingredientes (usando el vocabulario de alimentos que hemos aprendido) y los pasos para cocinarla. Recuerda usar los pronombres que hemos estudiado (lo, la, le, les...) para que tu texto suene muy natural (por ejemplo: "Pela la cebolla y córtala en trozos pequeños").</li>
+<li><strong>Publícala en Padlet. </strong>Usaremos una pizarra digital llamada Padlet. Allí subirás tu receta, le pondrás un título bonito y añadirás una foto apetitosa de tu plato. ¡No te preocupes, aprenderemos a usar esta herramienta paso a paso en clase!</li>
+<li><strong>Descubre otros sabores.</strong> Una vez que todas las recetas estén publicadas, podrás leer las de tus compañeros, dejarles comentarios en español y, quién sabe, ¡quizás animarte a cocinar alguna en tu casa!</li>
+</ol>
+<p>Este proyecto es una oportunidad fantástica para viajar por el mundo a través de la comida sin salir de clase, mientras demostramos todo el español que hemos aprendido.</p>
+<p>¡Prepara tu delantal, que empezamos a cocinar en español!</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p><strong>Nuestro libro de recetas en internet</strong></p>
+<p>¡Hola a todos y todas!</p>
+<p>En este tema vamos a aprender cosas muy útiles en español:</p>
+<p><strong>Vocabulario sobre la comida.</strong><br><strong>Cómo dar instrucciones para cocinar.</strong><br><strong>Cómo hablar mejor usando pronombres (palabras cortas como lo, la, le...).</strong><br></p>
+<p>Al final del proyecto, haremos juntos <span style="text-decoration: underline;">un libro de recetas en internet</span>. Cada estudiante escribirá la receta de un plato típico de su país.</p>
+<p>Para hacerlo, vamos a seguir estos 4 pasos:</p>
+<p><strong>Paso 1: Elige tu plato favorito. </strong>Piensa en una receta tradicional de tu país que quieras enseñar a la clase.<br><strong>Paso 2: Escribe la receta. </strong>Escribe la lista de ingredientes y los pasos para cocinarla. Recuerda usar el español que hemos aprendido (por ejemplo: "Pela la cebolla y córtala").<br><strong>Paso 3: Sube tu receta a internet. </strong>Usaremos una pizarra en internet que se llama Padlet. Allí pondrás tu receta, un título y una foto de tu plato. ¡Nosotros te enseñaremos a usarlo en clase, no te preocupes!<br><strong>Paso 4: Conoce otras comidas.</strong> Cuando terminemos, podrás leer las recetas de tus compañeros y escribirles comentarios en español. ¡Quizás te animes a cocinar alguna en tu casa!</p>
+<p><br>Este proyecto es perfecto para viajar por el mundo a través de la comida y practicar nuestro español.</p>
+<p>¡Ponte el delantal, que empezamos a cocinar!</p><button class="exe-udlContent-alt-content-hide">Close</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776796980752-3tel5h579</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Materiales y recursos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Materiales y recursos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Materiales y recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776796980752-3tel5h579</odePageId>
+      <odeBlockId>block-1776796980752-l93u345rt</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776796980752-3tel5h579</odePageId>
+          <odeBlockId>block-1776796980752-l93u345rt</odeBlockId>
+          <odeIdeviceId>idevice-1776796980752-nuk5yssba</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://www.symbaloo.com/shared/AAAABvGOTqEAA42ADs903w==" title="Symbaloo de materiales" target="_blank" rel="noopener">Symbaloo de materiales para estudiantes</a></p>
+<p><a href="https://padlet.com/gerardocruz8/recursos-72hi2b2b32r7istq" target="_blank" title="" rel="noopener">Padlet de materiales para docentes</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776796799460-w8f3ae6na</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776796799460-w8f3ae6na</odePageId>
+      <odeBlockId>block-1776796799461-bp85zsjfg</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776796799460-w8f3ae6na</odePageId>
+          <odeBlockId>block-1776796799461-bp85zsjfg</odeBlockId>
+          <odeIdeviceId>idevice-1776796799461-mszo582nt</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/Sabores del mundo.png" width="1423" height="680" alt="Temporización de la unidad"></p>
+<p>(Elaboración propia)</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p><strong>Nuestro calendario: ¿Qué vamos a hacer cada día?</strong></p>
+<p><strong>Lunes: Comidas y compras</strong></p>
+<p>Hablaremos sobre los diferentes desayunos del mundo.<br>Aprenderemos a usar las medidas, los envases y a preguntar los precios.<br>Estudiaremos palabras nuevas sobre alimentos y comida.<br></p>
+<p><strong>Martes: Gramática (CD y CI)</strong></p>
+<p>Aprenderemos a usar el "Complemento Directo" para hablar mejor y no repetir palabras.<br>Practicaremos cómo usar el "Complemento Directo de persona".<br>Aprenderemos a usar el "Complemento Indirecto".<br></p>
+<p><strong>Miércoles: Dar instrucciones</strong></p>
+<p>Escucharemos audios para practicar y entender mejor el español.<br>Aprenderemos a poner en orden los pasos de una receta.<br>Escribiremos una receta de España trabajando con un compañero.<br></p>
+<p><strong>Jueves: Nuestras recetas</strong></p>
+<p>Haremos un juego divertido para repasar todo lo que hemos aprendido.<br>Escribirás la receta de un plato típico de tu país.<br>Leeremos las recetas de los compañeros y les dejaremos comentarios.</p><button class="exe-udlContent-alt-content-hide">Close</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-qywq0v81q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-qywq0v81q</odePageId>
+      <odeBlockId>block-mo8xdfw2-0k4useiwl</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-qywq0v81q</odePageId>
+          <odeBlockId>block-mo8xdfw2-0k4useiwl</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw2-efgctsxvj</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://docs.google.com/document/d/1V-6f5aTLdTN0lzWmfsfwKkUPabOWjaZSlO-wNWZW4gE/edit?usp=sharing" target="_blank" rel="noopener" title="">Tareas y criterios de evaluación</a></p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p><strong>Nuestro plan de trabajo</strong>: ¿Qué vamos a hacer en este proyecto?</p>
+<p><strong>Tipos de desayunos</strong></p>
+<p>¿Qué voy a aprender?: A dar información básica sobre mí, mis gustos y mis costumbres.<br>¿Con quién trabajo?: En pareja o con toda la clase.<br>Tiempo: 40 min.<br>Herramienta: eXeLearning.</p>
+<p><br><strong>Envases, medidas y precios</strong></p>
+<p>¿Qué voy a aprender?: A entender textos cortos y fáciles sobre temas de la vida diaria.<br>¿Con quién trabajo?: Solo, en pareja o con toda la clase.<br>Tiempo: 40 min.<br>Herramienta: eXeLearning, Wordwall, ArcheELE.<br><strong></strong></p>
+<p><strong>Vocabulario de comida</strong></p>
+<p>¿Qué voy a aprender?: A buscar y entender información útil en páginas web de forma sencilla.<br>¿Con quién trabajo?: En grupos.<br>Tiempo: 40 min.<br>Herramienta: Quizlet.<br></p>
+<p><strong>El complemento directo (CD)</strong></p>
+<p>¿Qué voy a aprender?: A participar en conversaciones fáciles sobre la familia, el tiempo libre o los gustos.<br>¿Con quién trabajo?: Solo o en pareja.<br>Tiempo: 40 min.<br>Herramienta: eXeLearning.<br></p>
+<p><strong>El CD de persona</strong></p>
+<p>¿Qué voy a aprender?: A participar en conversaciones y saber hacer sugerencias o dar opiniones.<br>¿Con quién trabajo?: Solo, en pareja o con toda la clase.<br>Tiempo: 40 min.<br>Herramienta: eXeLearning.</p>
+<p><br><strong>El complemento indirecto (CI)</strong></p>
+<p>¿Qué voy a aprender?: A reconocer cómo se forman correctamente las frases escritas en español.<br>¿Con quién trabajo?: En pareja o con toda la clase.<br>Tiempo: 40 min.<br>Herramienta: eXeLearning.<br><strong></strong></p>
+<p><strong>Ordenar una receta</strong></p>
+<p>¿Qué voy a aprender?: A entender la información cuando está en imágenes, dibujos o textos cortos.<br>¿Con quién trabajo?: Solo, en pareja o con toda la clase.<br>Tiempo: 20 min.<br>Herramienta: eXeLearning.<br></p>
+<p><strong>Entender una receta</strong></p>
+<p>¿Qué voy a aprender?: A comprender la idea principal de una conversación cuando las personas hablan claro y despacio.<br>¿Con quién trabajo?: Solo o en pareja.<br>Tiempo: 40 min.<br>Herramienta: ProfedeELE.<br></p>
+<p><strong>Escribir una receta</strong></p>
+<p>¿Qué voy a aprender?: A escribir instrucciones sencillas (paso a paso) para explicar cómo se hace algo.<br>¿Con quién trabajo?: En pareja.<br>Tiempo: 60 min.<br>Herramienta: Papel o documento de texto.<br></p>
+<p><strong>Juego de revisión</strong></p>
+<p>¿Qué voy a aprender?: A recordar y comprobar todo lo que hemos aprendido en las actividades anteriores.<br>¿Con quién trabajo?: En pareja.<br>Tiempo: 30 min.<br>Herramienta: Kahoot.<br></p>
+<p><strong>Escribir una receta propia</strong></p>
+<p>¿Qué voy a aprender?: A escribir los pasos de una receta para publicarla en internet.<br>¿Con quién trabajo?: Solo.<br>Tiempo: 70 min.<br>Herramienta: Padlet.<br></p>
+<p><strong>Comentar recetas</strong></p>
+<p>¿Qué voy a aprender?: A conocer y respetar las diferencias culturales y las costumbres de otros países.<br>¿Con quién trabajo?: Solo o en pareja.<br>Tiempo: 20 min.<br>Herramienta: Padlet.</p><button class="exe-udlContent-alt-content-hide">Cerrar</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-go6j5h36h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-go6j5h36h</odePageId>
+      <odeBlockId>block-mo8xdfw3-ftyv0okmd</odeBlockId>
+      <blockName>Rúrbica de coevaluación y heteroevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-go6j5h36h</odePageId>
+          <odeBlockId>block-mo8xdfw3-ftyv0okmd</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw3-rakqxrexx</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/A2.Sabores del mundo.Rúbrica_Page_2.png" title="Rúbrica de evaluación" width="1423" height="2010" alt="Rúbrica de evaluación"></p>
+<p>(Elaboración propia)</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p><strong>Rúbrica de coevaluación y heteroevaluación</strong></p>
+<p><strong>Mi evaluación: ¿Cómo he escrito mi receta?</strong></p>
+<p>Para cada punto, debes pensar si lo has hecho: Bien / Puedo mejorar / Necesito mejorar.</p>
+<p>1. <strong>Seguir las instrucciones</strong> (Adecuación): He escrito el texto que me piden y he escrito la cantidad de palabras necesarias.<br>2. <strong>Claridad</strong> (Coherencia): Mi texto es fácil de entender al leerlo la primera vez y no tiene partes confusas.<br>3. <strong>Presentación </strong>(Estructura): El texto está ordenado, está separado en párrafos y tiene márgenes.<br>4. <strong>Orden de las ideas </strong>(Organización): He organizado mis ideas usando palabras para unir mis frases (como y, también, pero, por eso, primero, después).<br>5. <strong>Ortografía</strong>: He escrito bien las letras (b/p, c/g, etc.), las mayúsculas, los puntos y las comas. También he puesto las tildes a los verbos.<br>6. <strong>Gramática</strong>: He usado bien los verbos en presente, los plurales, el masculino y femenino, y los pronombres que hemos estudiado (CD y CI).<br>7. <strong>Preposiciones y artículos</strong>: He usado correctamente las palabras pequeñas que acompañan a los nombres y verbos (como de, en, a, hasta, por, el, la).<br>8. <strong>Vocabulario</strong>: He usado muchas palabras diferentes y no repito siempre las mismas.<br>9. <strong>Detalles extra</strong> (Alcance): He añadido alguna información que, aunque no es obligatoria, es interesante y útil.<br>10. <strong>Nota final</strong> (Valoración global): En general, mi texto está bien escrito, se entiende perfectamente y demuestra todo lo que sé hacer en español.<br></p>
+<p><strong>Mis próximos objetivos:</strong></p>
+<p>¿Qué dos puntos de la lista anterior necesito mejorar primero?<br>Escribe dos errores concretos que vas a intentar no repetir la próxima vez:</p>
+<p>Escribe dos cosas positivas del texto:</p>
+<button class="exe-udlContent-alt-content-hide">Close</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-go6j5h36h</odePageId>
+      <odeBlockId>block-mo8xdfw3-dwj0tpcjh</odeBlockId>
+      <blockName>Diana de autoevaluación</blockName>
+      <iconName>udl_rep_conocer</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-go6j5h36h</odePageId>
+          <odeBlockId>block-mo8xdfw3-dwj0tpcjh</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw3-weda9h6j3</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><img src="{{context_path}}/content/resources/Diana.png" width="1408" height="768" alt="Diana de autoevaluación"></p>
+<p>(Elaborado con Nano Banana)</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura fácil</h2></header><p>Diana de autoevaluación</p>
+<p>Mi autoevaluación: ¿Qué he aprendido en este proyecto?</p>
+<p>Lee estas 4 frases. Piensa cómo lo haces ahora (Necesito mejorar / Puedo mejorar / Lo hago muy bien):</p>
+<p>1. Escribir una receta: Ya sé escribir la lista de ingredientes y explicar paso a paso cómo se prepara un plato de comida.<br>2. Gramática (CD y CI): Ya sé usar palabras cortas como lo, la, le, les para hablar y escribir de forma más natural, sin repetir las palabras.<br>3. Vocabulario de comida: Conozco muchas palabras nuevas sobre alimentos, frutas, verduras, carnes y cosas de la cocina.<br>4. Usar internet (Padlet): Ya sé cómo usar la pizarra digital de Padlet para subir mi trabajo, poner fotos y leer a mis compañeros.</p>
+<p> <br> </p><button class="exe-udlContent-alt-content-hide">Cerrar</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776800015374-j8eudbfc0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776800015374-j8eudbfc0</odePageId>
+      <odeBlockId>block-1776800015374-mxs9zrdkz</odeBlockId>
+      <blockName>Rúrbica de coevaluación y heteroevaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776800015374-j8eudbfc0</odePageId>
+          <odeBlockId>block-1776800015374-mxs9zrdkz</odeBlockId>
+          <odeIdeviceId>idevice-1776800015374-rhhbblc41</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><a href="https://docs.google.com/document/d/1V-6f5aTLdTN0lzWmfsfwKkUPabOWjaZSlO-wNWZW4gE/edit?usp=sharing" title="">Tareas y criterios de evaluación</a></p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776800015374-j8eudbfc0</odePageId>
+      <odeBlockId>block-1776800015374-yanvl13bj</odeBlockId>
+      <blockName>Consejos</blockName>
+      <iconName>udl_rep_conocer</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776800015374-j8eudbfc0</odePageId>
+          <odeBlockId>block-1776800015374-yanvl13bj</odeBlockId>
+          <odeIdeviceId>idevice-1776800015374-4cb7q1xaj</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-representation"><section class="exe-udlContent-block"><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p><strong>&nbsp;Consejos para la implementación en el aula</strong></p>
+<p><br>Si estás pensando en llevar esta situación de aprendizaje a tu aula, te dejo algunas recomendaciones metodológicas y prácticas que te ayudarán a sacarle el máximo partido al proyecto:</p>
+<p><strong>1. La gramática al servicio de la comunicación</strong>&nbsp;</p>
+<p>El nivel A2 es un momento crítico donde los estudiantes se enfrentan a temas gramaticales áridos, como los pronombres de complemento directo (CD) e indirecto (CI). En el alumnado adulto, la gramática descontextualizada suele generar frustración. El éxito de este proyecto radica en no enseñar los pronombres de forma aislada, sino como herramientas necesarias para que sus recetas suenen naturales y fluidas (evitando la repetición constante de los ingredientes). Anima a los estudiantes a "cocinar mentalmente" en clase: ¿Qué haces con la cebolla? La pelo y la corto.</p>
+<p><strong>2. Gestión de la brecha digital en adultos</strong></p>
+<p>El proyecto culmina con la creación de un recetario en una plataforma digital (Padlet) y utiliza diversas herramientas (eXeLearning, Quizlet, Kahoot). Es muy probable que encuentres diferentes niveles de alfabetización digital en tu aula.</p>
+<p><span style="text-decoration: underline;">Paciencia y andamiaje:</span> Dedica tiempo a proyectar la herramienta en la pizarra y hacer un ejemplo todos juntos antes de pedirles que la usen.<br><span style="text-decoration: underline;">Flexibilidad (DUA): </span>Si un estudiante siente demasiada ansiedad tecnológica, permítele hacer el borrador de su receta en papel. Puedes emparejarlo con un compañero con mayores destrezas digitales para el momento de la publicación.</p>
+<p><br><strong>3. Seguridad e identidad digital</strong></p>
+<p>Al trabajar en entornos en línea y pedirles que compartan aspectos personales (sus recetas, vídeos o fotos), es fundamental establecer unas normas básicas desde el primer día. Recuerda a tu alumnado:</p>
+<p><span style="text-decoration: underline;">Utilizar los canales oficiales</span> (como el correo del centro o Classroom), evitando grupos de WhatsApp no moderados.<br><span style="text-decoration: underline;">Pedir siempre permiso</span> antes de grabar o fotografiar a un compañero.<br><span style="text-decoration: underline;">No dar datos personales reales</span> si deciden usar herramientas de Inteligencia Artificial para corregir sus textos.</p>
+<p><br><strong>4. El aula como espacio de seguridad intercultural</strong></p>
+<p>La gastronomía toca la fibra emocional y la identidad cultural de nuestros estudiantes. Convierte las sesiones de presentación de recetas en un espacio de escucha activa y validación. No se trata solo de corregir su español, sino de interesarse genuinamente por sus raíces. Fomenta que los compañeros hagan preguntas (¿en qué época del año se come?, ¿quién te enseñó a cocinarlo?) para generar una interacción real y espontánea.</p>
+<p><strong>5. Evaluación formativa y metacognición</strong></p>
+<p>El objetivo no es poner una nota final al texto de la receta, sino acompañar el proceso de escritura.</p>
+<p>Usa la rúbrica de evaluación como un documento vivo: entrégala antes de que empiecen a escribir para que sepan qué se espera de ellos, y anímales a usarla como lista de comprobación de sus propios borradores.</p>
+<p><br>Utiliza la diana de autoevaluación al finalizar. En el aprendizaje de adultos, la capacidad de reflexionar sobre el propio progreso (saber qué han aprendido y en qué necesitan seguir trabajando) es un motor fundamental para mantener la motivación.</p>
+<p><br><strong>6. Agrupamientos estratégicos</strong></p>
+<p>En la temporalización muchas actividades alternan el trabajo individual, en parejas y en gran grupo. Puedes aprovechar el trabajo en parejas para unir perfiles complementarios: junta a estudiantes con lenguas maternas diferentes (para forzar el uso del español como lengua vehicular) o equilibra a estudiantes más tímidos con otros más extrovertidos.</p></div><article class="exe-udlContent-content-simplified js-hidden"><header class='exe-udlContent-alt-content-title'><h2>Lectura facilitada</h2></header><p>Diana de autoevaluación</p>
+<p>Mi autoevaluación: ¿Qué he aprendido en este proyecto?</p>
+<p>Lee estas 4 frases. Piensa cómo lo haces ahora (Necesito mejorar / Puedo mejorar / Lo hago muy bien):</p>
+<p>1. Escribir una receta: Ya sé escribir la lista de ingredientes y explicar paso a paso cómo se prepara un plato de comida.<br>2. Gramática (CD y CI): Ya sé usar palabras cortas como lo, la, le, les para hablar y escribir de forma más natural, sin repetir las palabras.<br>3. Vocabulario de comida: Conozco muchas palabras nuevas sobre alimentos, frutas, verduras, carnes y cosas de la cocina.<br>4. Usar internet (Padlet): Ya sé cómo usar la pizarra digital de Padlet para subir mi trabajo, poner fotos y leer a mis compañeros.</p>
+<p> <br> </p><button class="exe-udlContent-alt-content-hide">Cerrar</button></article></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8xdfw0-m0zxb9r8y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-m0zxb9r8y</odePageId>
+      <odeBlockId>block-mo8xdfw3-fsqgh9eth</odeBlockId>
+      <blockName>Autoría</blockName>
+      <iconName>udl_exp_tareagrupal</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-m0zxb9r8y</odePageId>
+          <odeBlockId>block-mo8xdfw3-fsqgh9eth</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw3-u44v5iw8x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><br /></h1>
+<table class="exe-table" style="height: 274px;"><caption></caption>
+<tbody>
+<tr style="height: 23px;">
+<th style="width: 436.4px; height: 23px;">Título</th>
+<td style="width: 881.4px; height: 23px;">Sabores del mundo</td>
+</tr>
+<tr style="height: 23px;">
+<th style="width: 436.4px; height: 23px;">Descripción</th>
+<td style="width: 881.4px; height: 23px; text-align: justify;">
+<p style="text-align: justify;">A través de este material, pretendo que el alumnado desarrolle su competencia comunicativa y plurilingüe mediante la creación de un producto final tangible y colaborativo: un recetario digital (y opcionalmente, videorrecetas cortas) con los platos de sus países.</p>
+</td>
+</tr>
+<tr>
+<th style="width: 436.4px;">Autor</th>
+<td style="width: 881.4px;">Gerardo Cruz</td>
+</tr>
+<tr style="height: 23px;">
+<th style="width: 436.4px; height: 23px;">Licencia</th>
+<td style="width: 881.4px; height: 23px;"><a rel="license noopener" href="http://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>
+<p style="text-align: right;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mo8xdfw3-u44v5iw8x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><br /></h1>\n<table class=\"exe-table\" style=\"height: 274px;\"><caption></caption>\n<tbody>\n<tr style=\"height: 23px;\">\n<th style=\"width: 436.4px; height: 23px;\">Título</th>\n<td style=\"width: 881.4px; height: 23px;\">Sabores del mundo</td>\n</tr>\n<tr style=\"height: 23px;\">\n<th style=\"width: 436.4px; height: 23px;\">Descripción</th>\n<td style=\"width: 881.4px; height: 23px; text-align: justify;\">\n<p style=\"text-align: justify;\">A través de este material, pretendo que el alumnado desarrolle su competencia comunicativa y plurilingüe mediante la creación de un producto final tangible y colaborativo: un recetario digital (y opcionalmente, videorrecetas cortas) con los platos de sus países.</p>\n</td>\n</tr>\n<tr>\n<th style=\"width: 436.4px;\">Autor</th>\n<td style=\"width: 881.4px;\">Gerardo Cruz</td>\n</tr>\n<tr style=\"height: 23px;\">\n<th style=\"width: 436.4px; height: 23px;\">Licencia</th>\n<td style=\"width: 881.4px; height: 23px;\"><a rel=\"license noopener\" href=\"http://creativecommons.org/licenses/by-nc-sa/4.0/\" target=\"_blank\">Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</a></td>\n</tr>\n</tbody>\n</table>\n<p style=\"text-align: center;\">Este contenido fue creado con <a href=\"http://exelearning.net/\">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p>\n<p style=\"text-align: right;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo8xdfw0-m0zxb9r8y</odePageId>
+      <odeBlockId>block-mo8xdfw3-bm8qnrhtw</odeBlockId>
+      <blockName>Archivo editable</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8xdfw0-m0zxb9r8y</odePageId>
+          <odeBlockId>block-mo8xdfw3-bm8qnrhtw</odeBlockId>
+          <odeIdeviceId>idevice-mo8xdfw3-qsl4dflre</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><p style="text-align: center;"></p>
+<ul>
+<li><span style="font-size: 14pt;">Este REA se ha publicado bajo <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" onclick="browseURL(this); return false;" target="_blank" rel="noopener">Licencia Creative Commons Reconocimiento No comercial Compartir igual 4.0</a></span></li>
+</ul>
+<ul>
+<li><span style="font-size: 14pt;">Esto significa que tienes la posibilidad de poder usarlo, descargarlo, redistribuirlo y modificarlo para adaptarlo a tus necesidades.</span><span style="font-size: 14pt;"></span></li>
+</ul>
+<ul>
+<li><span style="font-size: 14pt;">Sigue estos pasos para usar/redistribuir/modificar este REA:</span><span style="font-size: 14pt;"></span></li>
+</ul>
+<p style="padding-left: 60px;"><span style="font-size: 14pt;"><strong><span style="font-size: 24pt;">1.</span></strong> Descarga el archivo fuente. Con esto tienes el recurso original en formato editable.</span></p>
+<p style="padding-left: 60px;"><span style="font-size: 14pt;"><strong><span style="font-size: 24pt;">2.</span></strong> Modifícalo </span><span style="font-size: 14pt;">usando </span><a href="http://exelearning.net/" target="_blank" title="Accede a la web de eXeLearning (abre en nueva ventana)" rel="noopener" style="font-size: 14pt;">eXeLearning</a><span style="font-size: 14pt;">.</span></p>
+<p style="padding-left: 60px;"><span style="font-size: 14pt;"><strong><span style="font-size: 24pt;">3.</span></strong> Si aun no lo tienes, descarga e instala&nbsp;</span><span style="font-size: 14pt;">el <a href="https://edea.juntadeandalucia.es/bancorecursos/file/6d215d5c-1983-41e3-80d1-50572b852eb9/1/guia_crea_tu_rea_proyecto_rea_andalucia.zip/3_pautas_para_el_diseo.html" target="_blank" title="estilo EducaAnd" rel="noopener">estilo EducaAnd</a>.</span></p>
+<p style="padding-left: 60px;"><span style="font-size: 14pt;"><strong><span style="font-size: 24pt;">4.</span></strong>&nbsp;S</span><span style="font-size: 14pt;">i lo modificas, has de reconocer la autoría y</span><span style="font-size: 14pt;">&nbsp;publicarlo con la misma licencia (CC BY-SA-NC).</span></p>
+<p style="padding-left: 120px;"><span style="font-size: 14pt;"></span><span style="font-size: 14pt;">Puedes usar esta cita para referenciarlo:</span></p>
+<p style="padding-left: 120px;"><em><span style="font-size: 14pt;">Este REA es una adaptación del recurso original "Sabores del mundo" del <a href="https://www.juntadeandalucia.es/educacion/portals/web/transformacion-digital-educativa/rea" target="_blank" title="Accede a la web del Proyecto REA Andalucía (abre en nueva ventana)" rel="noopener">Proyecto REA Andalucía</a> de la <a href="https://www.juntadeandalucia.es/educacion/portals/web/ced" target="_blank" rel="noopener">Consejería de Educación y Deporte</a> de la Junta de Andalucía, que lo distribuye bajo</span></em><em>&nbsp;<a rel="license noopener" href="http://creativecommons.org/licenses/by-sa/4.0/" style="font-size: 1.05em;" target="_blank">licencia de CC BY-SA-NC.</a></em></p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el fichero .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>3</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
